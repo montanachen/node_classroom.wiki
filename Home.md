@@ -33,3 +33,5 @@ function test (err , data){
 fs.readFile( './hello.js' , test )
 
 ```
+最後一行 因 fs.readFile() 為回呼函數 , 所以 test 函數不須加 () "test()" 
+fs.readFile( './hello.js' , test )
